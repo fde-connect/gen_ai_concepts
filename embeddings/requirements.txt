@@ -1,0 +1,6 @@
+nbformat
+numpy
+sentence-transformers
+langchain-huggingface
+scikit-learn
+langchain-groq
