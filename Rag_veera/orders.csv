@@ -1,0 +1,1000 @@
+Record Number: 1
+OrderID: 1001
+OrderDate: 2025-03-12
+Customer: Customer_8
+City: Bengaluru
+Category: Clothing
+Quantity: 1
+Price: 199
+Total: 199
+------------------------------------------------------------
+Record Number: 2
+OrderID: 1002
+OrderDate: 2025-05-20
+Customer: Customer_3
+City: Delhi
+Category: Home
+Quantity: 1
+Price: 1499
+Total: 1499
+------------------------------------------------------------
+Record Number: 3
+OrderID: 1003
+OrderDate: 2025-01-24
+Customer: Customer_7
+City: Bengaluru
+Category: Sports
+Quantity: 1
+Price: 199
+Total: 199
+------------------------------------------------------------
+Record Number: 4
+OrderID: 1004
+OrderDate: 2025-05-24
+Customer: Customer_7
+City: Delhi
+Category: Home
+Quantity: 5
+Price: 199
+Total: 995
+------------------------------------------------------------
+Record Number: 5
+OrderID: 1005
+OrderDate: 2025-05-31
+Customer: Customer_9
+City: Hyderabad
+Category: Clothing
+Quantity: 2
+Price: 799
+Total: 1598
+------------------------------------------------------------
+Record Number: 6
+OrderID: 1006
+OrderDate: 2025-03-13
+Customer: Customer_5
+City: Bengaluru
+Category: Books
+Quantity: 4
+Price: 499
+Total: 1996
+------------------------------------------------------------
+Record Number: 7
+OrderID: 1007
+OrderDate: 2025-04-08
+Customer: Customer_4
+City: Chennai
+Category: Books
+Quantity: 1
+Price: 199
+Total: 199
+------------------------------------------------------------
+Record Number: 8
+OrderID: 1008
+OrderDate: 2025-01-12
+Customer: Customer_24
+City: Mumbai
+Category: Sports
+Quantity: 5
+Price: 499
+Total: 2495
+------------------------------------------------------------
+Record Number: 9
+OrderID: 1009
+OrderDate: 2025-01-21
+Customer: Customer_18
+City: Chennai
+Category: Sports
+Quantity: 1
+Price: 799
+Total: 799
+------------------------------------------------------------
+Record Number: 10
+OrderID: 1010
+OrderDate: 2025-02-19
+Customer: Customer_23
+City: Hyderabad
+Category: Electronics
+Quantity: 3
+Price: 999
+Total: 2997
+------------------------------------------------------------
+Record Number: 11
+OrderID: 1011
+OrderDate: 2025-01-21
+Customer: Customer_28
+City: Bengaluru
+Category: Electronics
+Quantity: 2
+Price: 499
+Total: 998
+------------------------------------------------------------
+Record Number: 12
+OrderID: 1012
+OrderDate: 2025-04-27
+Customer: Customer_21
+City: Chennai
+Category: Clothing
+Quantity: 4
+Price: 499
+Total: 1996
+------------------------------------------------------------
+Record Number: 13
+OrderID: 1013
+OrderDate: 2025-02-23
+Customer: Customer_22
+City: Chennai
+Category: Electronics
+Quantity: 3
+Price: 499
+Total: 1497
+------------------------------------------------------------
+Record Number: 14
+OrderID: 1014
+OrderDate: 2025-02-13
+Customer: Customer_18
+City: Bengaluru
+Category: Clothing
+Quantity: 5
+Price: 1499
+Total: 7495
+------------------------------------------------------------
+Record Number: 15
+OrderID: 1015
+OrderDate: 2025-03-11
+Customer: Customer_30
+City: Delhi
+Category: Clothing
+Quantity: 4
+Price: 799
+Total: 3196
+------------------------------------------------------------
+Record Number: 16
+OrderID: 1016
+OrderDate: 2025-02-28
+Customer: Customer_27
+City: Hyderabad
+Category: Books
+Quantity: 3
+Price: 199
+Total: 597
+------------------------------------------------------------
+Record Number: 17
+OrderID: 1017
+OrderDate: 2025-01-17
+Customer: Customer_7
+City: Delhi
+Category: Books
+Quantity: 4
+Price: 499
+Total: 1996
+------------------------------------------------------------
+Record Number: 18
+OrderID: 1018
+OrderDate: 2025-05-08
+Customer: Customer_13
+City: Mumbai
+Category: Clothing
+Quantity: 2
+Price: 1499
+Total: 2998
+------------------------------------------------------------
+Record Number: 19
+OrderID: 1019
+OrderDate: 2025-03-05
+Customer: Customer_24
+City: Delhi
+Category: Sports
+Quantity: 3
+Price: 299
+Total: 897
+------------------------------------------------------------
+Record Number: 20
+OrderID: 1020
+OrderDate: 2025-05-30
+Customer: Customer_14
+City: Delhi
+Category: Home
+Quantity: 3
+Price: 1499
+Total: 4497
+------------------------------------------------------------
+Record Number: 21
+OrderID: 1021
+OrderDate: 2025-02-05
+Customer: Customer_17
+City: Mumbai
+Category: Electronics
+Quantity: 3
+Price: 299
+Total: 897
+------------------------------------------------------------
+Record Number: 22
+OrderID: 1022
+OrderDate: 2025-02-09
+Customer: Customer_21
+City: Bengaluru
+Category: Home
+Quantity: 1
+Price: 199
+Total: 199
+------------------------------------------------------------
+Record Number: 23
+OrderID: 1023
+OrderDate: 2025-04-09
+Customer: Customer_13
+City: Delhi
+Category: Home
+Quantity: 5
+Price: 199
+Total: 995
+------------------------------------------------------------
+Record Number: 24
+OrderID: 1024
+OrderDate: 2025-05-22
+Customer: Customer_28
+City: Hyderabad
+Category: Electronics
+Quantity: 5
+Price: 499
+Total: 2495
+------------------------------------------------------------
+Record Number: 25
+OrderID: 1025
+OrderDate: 2025-06-14
+Customer: Customer_11
+City: Hyderabad
+Category: Books
+Quantity: 5
+Price: 499
+Total: 2495
+------------------------------------------------------------
+Record Number: 26
+OrderID: 1026
+OrderDate: 2025-04-27
+Customer: Customer_1
+City: Chennai
+Category: Sports
+Quantity: 4
+Price: 299
+Total: 1196
+------------------------------------------------------------
+Record Number: 27
+OrderID: 1027
+OrderDate: 2025-01-28
+Customer: Customer_28
+City: Chennai
+Category: Sports
+Quantity: 2
+Price: 999
+Total: 1998
+------------------------------------------------------------
+Record Number: 28
+OrderID: 1028
+OrderDate: 2025-02-09
+Customer: Customer_12
+City: Bengaluru
+Category: Sports
+Quantity: 5
+Price: 299
+Total: 1495
+------------------------------------------------------------
+Record Number: 29
+OrderID: 1029
+OrderDate: 2025-06-03
+Customer: Customer_11
+City: Mumbai
+Category: Electronics
+Quantity: 5
+Price: 199
+Total: 995
+------------------------------------------------------------
+Record Number: 30
+OrderID: 1030
+OrderDate: 2025-03-20
+Customer: Customer_8
+City: Hyderabad
+Category: Clothing
+Quantity: 1
+Price: 499
+Total: 499
+------------------------------------------------------------
+Record Number: 31
+OrderID: 1031
+OrderDate: 2025-01-22
+Customer: Customer_24
+City: Mumbai
+Category: Electronics
+Quantity: 5
+Price: 199
+Total: 995
+------------------------------------------------------------
+Record Number: 32
+OrderID: 1032
+OrderDate: 2025-02-02
+Customer: Customer_22
+City: Mumbai
+Category: Sports
+Quantity: 5
+Price: 299
+Total: 1495
+------------------------------------------------------------
+Record Number: 33
+OrderID: 1033
+OrderDate: 2025-05-16
+Customer: Customer_28
+City: Delhi
+Category: Home
+Quantity: 2
+Price: 499
+Total: 998
+------------------------------------------------------------
+Record Number: 34
+OrderID: 1034
+OrderDate: 2025-06-26
+Customer: Customer_7
+City: Chennai
+Category: Home
+Quantity: 2
+Price: 999
+Total: 1998
+------------------------------------------------------------
+Record Number: 35
+OrderID: 1035
+OrderDate: 2025-05-13
+Customer: Customer_15
+City: Hyderabad
+Category: Clothing
+Quantity: 3
+Price: 799
+Total: 2397
+------------------------------------------------------------
+Record Number: 36
+OrderID: 1036
+OrderDate: 2025-03-28
+Customer: Customer_1
+City: Delhi
+Category: Sports
+Quantity: 2
+Price: 199
+Total: 398
+------------------------------------------------------------
+Record Number: 37
+OrderID: 1037
+OrderDate: 2025-02-26
+Customer: Customer_1
+City: Hyderabad
+Category: Electronics
+Quantity: 2
+Price: 999
+Total: 1998
+------------------------------------------------------------
+Record Number: 38
+OrderID: 1038
+OrderDate: 2025-01-09
+Customer: Customer_28
+City: Chennai
+Category: Electronics
+Quantity: 2
+Price: 199
+Total: 398
+------------------------------------------------------------
+Record Number: 39
+OrderID: 1039
+OrderDate: 2025-03-13
+Customer: Customer_22
+City: Mumbai
+Category: Clothing
+Quantity: 5
+Price: 299
+Total: 1495
+------------------------------------------------------------
+Record Number: 40
+OrderID: 1040
+OrderDate: 2025-05-27
+Customer: Customer_19
+City: Mumbai
+Category: Clothing
+Quantity: 5
+Price: 299
+Total: 1495
+------------------------------------------------------------
+Record Number: 41
+OrderID: 1041
+OrderDate: 2025-02-18
+Customer: Customer_4
+City: Hyderabad
+Category: Home
+Quantity: 4
+Price: 799
+Total: 3196
+------------------------------------------------------------
+Record Number: 42
+OrderID: 1042
+OrderDate: 2025-04-16
+Customer: Customer_15
+City: Hyderabad
+Category: Electronics
+Quantity: 3
+Price: 799
+Total: 2397
+------------------------------------------------------------
+Record Number: 43
+OrderID: 1043
+OrderDate: 2025-03-28
+Customer: Customer_26
+City: Hyderabad
+Category: Clothing
+Quantity: 1
+Price: 799
+Total: 799
+------------------------------------------------------------
+Record Number: 44
+OrderID: 1044
+OrderDate: 2025-05-18
+Customer: Customer_15
+City: Bengaluru
+Category: Home
+Quantity: 2
+Price: 299
+Total: 598
+------------------------------------------------------------
+Record Number: 45
+OrderID: 1045
+OrderDate: 2025-04-29
+Customer: Customer_8
+City: Hyderabad
+Category: Home
+Quantity: 2
+Price: 499
+Total: 998
+------------------------------------------------------------
+Record Number: 46
+OrderID: 1046
+OrderDate: 2025-01-13
+Customer: Customer_21
+City: Delhi
+Category: Electronics
+Quantity: 5
+Price: 199
+Total: 995
+------------------------------------------------------------
+Record Number: 47
+OrderID: 1047
+OrderDate: 2025-02-12
+Customer: Customer_14
+City: Mumbai
+Category: Home
+Quantity: 1
+Price: 299
+Total: 299
+------------------------------------------------------------
+Record Number: 48
+OrderID: 1048
+OrderDate: 2025-01-16
+Customer: Customer_6
+City: Mumbai
+Category: Electronics
+Quantity: 2
+Price: 799
+Total: 1598
+------------------------------------------------------------
+Record Number: 49
+OrderID: 1049
+OrderDate: 2025-04-27
+Customer: Customer_10
+City: Mumbai
+Category: Sports
+Quantity: 4
+Price: 499
+Total: 1996
+------------------------------------------------------------
+Record Number: 50
+OrderID: 1050
+OrderDate: 2025-02-18
+Customer: Customer_10
+City: Bengaluru
+Category: Electronics
+Quantity: 4
+Price: 299
+Total: 1196
+------------------------------------------------------------
+Record Number: 51
+OrderID: 1051
+OrderDate: 2025-05-19
+Customer: Customer_2
+City: Chennai
+Category: Electronics
+Quantity: 5
+Price: 1499
+Total: 7495
+------------------------------------------------------------
+Record Number: 52
+OrderID: 1052
+OrderDate: 2025-05-03
+Customer: Customer_17
+City: Delhi
+Category: Clothing
+Quantity: 1
+Price: 999
+Total: 999
+------------------------------------------------------------
+Record Number: 53
+OrderID: 1053
+OrderDate: 2025-01-21
+Customer: Customer_28
+City: Bengaluru
+Category: Electronics
+Quantity: 1
+Price: 999
+Total: 999
+------------------------------------------------------------
+Record Number: 54
+OrderID: 1054
+OrderDate: 2025-06-22
+Customer: Customer_28
+City: Bengaluru
+Category: Home
+Quantity: 5
+Price: 199
+Total: 995
+------------------------------------------------------------
+Record Number: 55
+OrderID: 1055
+OrderDate: 2025-03-05
+Customer: Customer_19
+City: Delhi
+Category: Electronics
+Quantity: 1
+Price: 999
+Total: 999
+------------------------------------------------------------
+Record Number: 56
+OrderID: 1056
+OrderDate: 2025-04-18
+Customer: Customer_22
+City: Delhi
+Category: Sports
+Quantity: 5
+Price: 199
+Total: 995
+------------------------------------------------------------
+Record Number: 57
+OrderID: 1057
+OrderDate: 2025-03-08
+Customer: Customer_7
+City: Chennai
+Category: Clothing
+Quantity: 5
+Price: 499
+Total: 2495
+------------------------------------------------------------
+Record Number: 58
+OrderID: 1058
+OrderDate: 2025-02-03
+Customer: Customer_22
+City: Chennai
+Category: Home
+Quantity: 3
+Price: 799
+Total: 2397
+------------------------------------------------------------
+Record Number: 59
+OrderID: 1059
+OrderDate: 2025-01-03
+Customer: Customer_15
+City: Delhi
+Category: Sports
+Quantity: 3
+Price: 199
+Total: 597
+------------------------------------------------------------
+Record Number: 60
+OrderID: 1060
+OrderDate: 2025-05-18
+Customer: Customer_7
+City: Delhi
+Category: Books
+Quantity: 1
+Price: 199
+Total: 199
+------------------------------------------------------------
+Record Number: 61
+OrderID: 1061
+OrderDate: 2025-01-18
+Customer: Customer_29
+City: Bengaluru
+Category: Books
+Quantity: 2
+Price: 499
+Total: 998
+------------------------------------------------------------
+Record Number: 62
+OrderID: 1062
+OrderDate: 2025-04-23
+Customer: Customer_27
+City: Delhi
+Category: Books
+Quantity: 3
+Price: 299
+Total: 897
+------------------------------------------------------------
+Record Number: 63
+OrderID: 1063
+OrderDate: 2025-05-16
+Customer: Customer_1
+City: Delhi
+Category: Books
+Quantity: 5
+Price: 1499
+Total: 7495
+------------------------------------------------------------
+Record Number: 64
+OrderID: 1064
+OrderDate: 2025-03-09
+Customer: Customer_4
+City: Hyderabad
+Category: Sports
+Quantity: 1
+Price: 299
+Total: 299
+------------------------------------------------------------
+Record Number: 65
+OrderID: 1065
+OrderDate: 2025-03-14
+Customer: Customer_20
+City: Bengaluru
+Category: Books
+Quantity: 2
+Price: 499
+Total: 998
+------------------------------------------------------------
+Record Number: 66
+OrderID: 1066
+OrderDate: 2025-06-12
+Customer: Customer_28
+City: Chennai
+Category: Sports
+Quantity: 2
+Price: 1499
+Total: 2998
+------------------------------------------------------------
+Record Number: 67
+OrderID: 1067
+OrderDate: 2025-01-14
+Customer: Customer_3
+City: Mumbai
+Category: Books
+Quantity: 4
+Price: 499
+Total: 1996
+------------------------------------------------------------
+Record Number: 68
+OrderID: 1068
+OrderDate: 2025-03-27
+Customer: Customer_25
+City: Bengaluru
+Category: Books
+Quantity: 1
+Price: 199
+Total: 199
+------------------------------------------------------------
+Record Number: 69
+OrderID: 1069
+OrderDate: 2025-04-24
+Customer: Customer_18
+City: Mumbai
+Category: Sports
+Quantity: 2
+Price: 1499
+Total: 2998
+------------------------------------------------------------
+Record Number: 70
+OrderID: 1070
+OrderDate: 2025-01-20
+Customer: Customer_29
+City: Bengaluru
+Category: Sports
+Quantity: 1
+Price: 199
+Total: 199
+------------------------------------------------------------
+Record Number: 71
+OrderID: 1071
+OrderDate: 2025-05-30
+Customer: Customer_18
+City: Bengaluru
+Category: Home
+Quantity: 1
+Price: 499
+Total: 499
+------------------------------------------------------------
+Record Number: 72
+OrderID: 1072
+OrderDate: 2025-03-20
+Customer: Customer_12
+City: Hyderabad
+Category: Books
+Quantity: 2
+Price: 199
+Total: 398
+------------------------------------------------------------
+Record Number: 73
+OrderID: 1073
+OrderDate: 2025-03-05
+Customer: Customer_22
+City: Hyderabad
+Category: Books
+Quantity: 2
+Price: 1499
+Total: 2998
+------------------------------------------------------------
+Record Number: 74
+OrderID: 1074
+OrderDate: 2025-06-08
+Customer: Customer_24
+City: Bengaluru
+Category: Clothing
+Quantity: 5
+Price: 799
+Total: 3995
+------------------------------------------------------------
+Record Number: 75
+OrderID: 1075
+OrderDate: 2025-04-16
+Customer: Customer_1
+City: Bengaluru
+Category: Books
+Quantity: 2
+Price: 299
+Total: 598
+------------------------------------------------------------
+Record Number: 76
+OrderID: 1076
+OrderDate: 2025-03-05
+Customer: Customer_9
+City: Bengaluru
+Category: Electronics
+Quantity: 4
+Price: 1499
+Total: 5996
+------------------------------------------------------------
+Record Number: 77
+OrderID: 1077
+OrderDate: 2025-05-01
+Customer: Customer_8
+City: Bengaluru
+Category: Home
+Quantity: 4
+Price: 199
+Total: 796
+------------------------------------------------------------
+Record Number: 78
+OrderID: 1078
+OrderDate: 2025-02-28
+Customer: Customer_8
+City: Hyderabad
+Category: Clothing
+Quantity: 3
+Price: 499
+Total: 1497
+------------------------------------------------------------
+Record Number: 79
+OrderID: 1079
+OrderDate: 2025-03-13
+Customer: Customer_28
+City: Hyderabad
+Category: Books
+Quantity: 4
+Price: 499
+Total: 1996
+------------------------------------------------------------
+Record Number: 80
+OrderID: 1080
+OrderDate: 2025-05-11
+Customer: Customer_13
+City: Delhi
+Category: Books
+Quantity: 3
+Price: 1499
+Total: 4497
+------------------------------------------------------------
+Record Number: 81
+OrderID: 1081
+OrderDate: 2025-03-08
+Customer: Customer_6
+City: Delhi
+Category: Books
+Quantity: 1
+Price: 199
+Total: 199
+------------------------------------------------------------
+Record Number: 82
+OrderID: 1082
+OrderDate: 2025-06-02
+Customer: Customer_14
+City: Chennai
+Category: Books
+Quantity: 1
+Price: 199
+Total: 199
+------------------------------------------------------------
+Record Number: 83
+OrderID: 1083
+OrderDate: 2025-05-11
+Customer: Customer_4
+City: Mumbai
+Category: Sports
+Quantity: 4
+Price: 999
+Total: 3996
+------------------------------------------------------------
+Record Number: 84
+OrderID: 1084
+OrderDate: 2025-01-12
+Customer: Customer_23
+City: Mumbai
+Category: Electronics
+Quantity: 2
+Price: 499
+Total: 998
+------------------------------------------------------------
+Record Number: 85
+OrderID: 1085
+OrderDate: 2025-06-25
+Customer: Customer_24
+City: Bengaluru
+Category: Books
+Quantity: 5
+Price: 999
+Total: 4995
+------------------------------------------------------------
+Record Number: 86
+OrderID: 1086
+OrderDate: 2025-06-20
+Customer: Customer_30
+City: Chennai
+Category: Sports
+Quantity: 4
+Price: 199
+Total: 796
+------------------------------------------------------------
+Record Number: 87
+OrderID: 1087
+OrderDate: 2025-02-01
+Customer: Customer_24
+City: Chennai
+Category: Sports
+Quantity: 3
+Price: 1499
+Total: 4497
+------------------------------------------------------------
+Record Number: 88
+OrderID: 1088
+OrderDate: 2025-04-15
+Customer: Customer_11
+City: Mumbai
+Category: Books
+Quantity: 3
+Price: 1499
+Total: 4497
+------------------------------------------------------------
+Record Number: 89
+OrderID: 1089
+OrderDate: 2025-02-19
+Customer: Customer_14
+City: Mumbai
+Category: Clothing
+Quantity: 5
+Price: 299
+Total: 1495
+------------------------------------------------------------
+Record Number: 90
+OrderID: 1090
+OrderDate: 2025-03-19
+Customer: Customer_13
+City: Delhi
+Category: Electronics
+Quantity: 5
+Price: 999
+Total: 4995
+------------------------------------------------------------
+Record Number: 91
+OrderID: 1091
+OrderDate: 2025-02-23
+Customer: Customer_14
+City: Delhi
+Category: Sports
+Quantity: 3
+Price: 499
+Total: 1497
+------------------------------------------------------------
+Record Number: 92
+OrderID: 1092
+OrderDate: 2025-04-24
+Customer: Customer_15
+City: Bengaluru
+Category: Sports
+Quantity: 3
+Price: 799
+Total: 2397
+------------------------------------------------------------
+Record Number: 93
+OrderID: 1093
+OrderDate: 2025-02-13
+Customer: Customer_22
+City: Hyderabad
+Category: Books
+Quantity: 4
+Price: 1499
+Total: 5996
+------------------------------------------------------------
+Record Number: 94
+OrderID: 1094
+OrderDate: 2025-06-12
+Customer: Customer_20
+City: Chennai
+Category: Electronics
+Quantity: 5
+Price: 1499
+Total: 7495
+------------------------------------------------------------
+Record Number: 95
+OrderID: 1095
+OrderDate: 2025-03-21
+Customer: Customer_8
+City: Bengaluru
+Category: Clothing
+Quantity: 2
+Price: 1499
+Total: 2998
+------------------------------------------------------------
+Record Number: 96
+OrderID: 1096
+OrderDate: 2025-03-04
+Customer: Customer_16
+City: Delhi
+Category: Electronics
+Quantity: 1
+Price: 199
+Total: 199
+------------------------------------------------------------
+Record Number: 97
+OrderID: 1097
+OrderDate: 2025-06-11
+Customer: Customer_19
+City: Bengaluru
+Category: Home
+Quantity: 4
+Price: 799
+Total: 3196
+------------------------------------------------------------
+Record Number: 98
+OrderID: 1098
+OrderDate: 2025-03-04
+Customer: Customer_5
+City: Hyderabad
+Category: Electronics
+Quantity: 4
+Price: 799
+Total: 3196
+------------------------------------------------------------
+Record Number: 99
+OrderID: 1099
+OrderDate: 2025-02-15
+Customer: Customer_26
+City: Delhi
+Category: Home
+Quantity: 4
+Price: 299
+Total: 1196
+------------------------------------------------------------
+Record Number: 100
+OrderID: 1100
+OrderDate: 2025-03-05
+Customer: Customer_30
+City: Hyderabad
+Category: Home
+Quantity: 1
+Price: 999
+Total: 999
+------------------------------------------------------------
